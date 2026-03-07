@@ -1,38 +1,123 @@
-.App {
+body {
+  background: #F8FAFC;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #0F172A;
+  margin: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.title {
   text-align: center;
+  margin-bottom: 30px;
+  color: #0F172A;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.card {
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 24px 28px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.theorem {
+  border-top: 4px solid #4F46E5;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+  font-family: monospace;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4F46E5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+button {
+  background: #4F46E5;
   color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  background: #4338CA;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.splitButton {
+  background: #10B981;
+  margin-top: 8px;
+  display: block;
+}
+
+.splitButton:hover {
+  background: #059669;
+}
+
+.visualStage {
+  background: #1E293B;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.block {
+  display: inline-block;
+  padding: 12px;
+  margin: 4px;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  animation: pop 0.25s ease;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.7);
+    opacity: 0.5;
   }
-  to {
-    transform: rotate(360deg);
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
   }
+}
+
+.legend {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #CBD5F5;
+}
+
+.slider {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.result {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 600;
 }
