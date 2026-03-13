@@ -6,6 +6,12 @@ The tool allows users to input a language and a string, generate possible splits
 
 ---
 
+## Live Demo Link
+
+https://rishabh1317.github.io/pumping-lemma-visualizer/
+
+---
+
 ## Features
 
 - Input a language example
